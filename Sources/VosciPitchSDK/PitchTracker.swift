@@ -6,7 +6,7 @@ import VosciPitchC
 ///
 /// Safe to use from several threads: audio arrives on one while the interface resets or reads on another.
 public final class PitchTracker {
-    public static let sdkVersion = "0.1.0"
+    public static let sdkVersion = "0.2.0"
 
     private static let logger = Logger(subsystem: "org.voicescience.pitchsdk", category: "license")
     private static let warnLock = NSLock()
@@ -57,7 +57,7 @@ public final class PitchTracker {
 
         let rawInfo = vosci_pitch_license_info(handle)
         let license = LicenseInfo(
-            status: LicenseStatusCode(rawValue: rawInfo.status_code) ?? .unlicensedGrace,
+            status: LicenseStatusCode(rawValue: rawInfo.status_code) ?? .unlicensed,
             tier: LicenseTier(rawValue: rawInfo.tier) ?? .unlicensed,
             unrestricted: rawInfo.unrestricted != 0,
             shouldPingInit: rawInfo.should_ping_init != 0,

@@ -8,7 +8,7 @@ Download `vosci-pitch-sdk-desktop-<version>.zip` from https://github.com/voicesc
 - `lib/macos/libvosci_pitch.dylib` (Apple silicon), `lib/windows/vosci_pitch.dll` (x64) and `lib/linux/libvosci_pitch.so` (x64)
 - `unity/`, the C# wrapper with an optional microphone component
 
-Get a key at https://developers.voicescience.org/sdk/. Give your app an ID when you ask for it, such as `com.example.app`: a key that names only websites does not work in desktop apps. Without a key, output stops after 60 seconds of audio.
+Get a key at https://developers.voicescience.org/sdk/. Give your app an ID when you ask for it, such as `com.example.app`: a key that names only websites does not work in desktop apps. Without a key there is no pitch; a 30-day evaluation key is free.
 
 Audio never leaves the device, and the desktop and Unity libraries make no network requests.
 

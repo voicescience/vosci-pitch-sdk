@@ -56,7 +56,7 @@ public enum LicenseStatusCode: Int32, Equatable, Sendable {
     case localDev = 0
     case valid = 1
     case gracePeriod = 2
-    case unlicensedGrace = 3
+    case unlicensed = 3
 }
 
 public enum LicenseTier: Int32, Equatable, Sendable {

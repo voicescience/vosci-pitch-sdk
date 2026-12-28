@@ -1,6 +1,6 @@
 # VoSci Pitch SDK licence
 
-Version 1, December 27, 2026
+Version 2, December 27, 2026
 
 This is an agreement between you (the company or person using the SDK) and Manuel Music Studio, LLC, which operates VoSci ("VoSci"). By installing or using the VoSci Pitch SDK (the "SDK") you accept it. If you accept for a company, you confirm that you may do so.
 
@@ -44,7 +44,7 @@ A key inside a released app can be read by others. That is expected, and is not 
 
 ## 5. Without a valid key
 
-Outside development builds, the SDK stops giving pitch after 60 seconds of audio when it has no valid key. After a key's end date it keeps working for a time so that a late renewal does not break your app: 30 days for Community and 60 days for Commercial and Enterprise. This is not extra licence time.
+Outside development builds, the SDK gives no pitch without a valid key. After a key's end date it keeps working for a time so that a late renewal does not break your app: 30 days for Community and 60 days for Commercial and Enterprise. This is not extra licence time.
 
 ## 6. Audio and data
 

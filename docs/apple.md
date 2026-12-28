@@ -3,7 +3,7 @@
 Live singing pitch on iOS and macOS, on the device: pitch, voicing and whether vibrato is happening, 100 times a second.
 
 - **On the device:** audio never leaves it.
-- **Runs without a key** in the iOS Simulator. On a device or a Mac it needs one, or output stops after 60 seconds of audio.
+- **Runs without a key** in the iOS Simulator. On a device or a Mac it gives no pitch without one; a 30-day evaluation key is free.
 - **Two layers:**
   1. Pure `PitchTracker` (`process([Float])` / zero-copy `UnsafeBufferPointer<Float>`).
   2. Optional `MicrophonePitchTracker` (`AVAudioEngine`).
@@ -14,7 +14,7 @@ In Xcode choose File > Add Package Dependencies and enter `https://github.com/vo
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/voicescience/vosci-pitch-sdk", from: "0.1.0"),
+    .package(url: "https://github.com/voicescience/vosci-pitch-sdk", from: "0.2.0"),
 ],
 ```
 

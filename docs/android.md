@@ -3,7 +3,7 @@
 Live singing pitch on Android (`minSdk 23`), on the device: pitch, voicing and whether vibrato is happening, 100 times a second.
 
 - **On the device:** audio never leaves it.
-- **Runs without a key** in debug builds. A release build needs one, or output stops after 60 seconds of audio.
+- **Runs without a key** in debug builds. A release build gives no pitch without one.
 - **Zero forced permissions:** Layer 1 (`PitchTracker`) adds no permissions or runtime Android dependencies. Layer 2 (`MicrophonePitchTracker`) uses `AudioRecord` and expects the host app to request `android.permission.RECORD_AUDIO`.
 
 ## Installation

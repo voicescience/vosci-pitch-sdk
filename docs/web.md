@@ -64,6 +64,6 @@ await mic.stop();
 
 - Unrestricted on `localhost`, `127.0.0.1`, `::1`, and `*.localhost`.
 - Paid Commercial/Enterprise tokens disable the disclosed init ping completely.
-- The licence token is checked on the page and again inside the worklet. Without one, output stops after 60 seconds of audio per page.
+- The licence token is checked on the page and again inside the worklet. Without a valid one there is no pitch, and the console says why.
 - Free/Eval builds emit a single non-blocking init ping (`{ host, sdk_version, tier, platform: "wasm" }`) per page session.
 - Audio never leaves the device.
