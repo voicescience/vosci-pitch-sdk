@@ -1,6 +1,6 @@
 # VoSci Pitch SDK licence
 
-Version 2, December 27, 2026
+Version 3, December 28, 2026
 
 This is an agreement between you (the company or person using the SDK) and Manuel Music Studio, LLC, which operates VoSci ("VoSci"). By installing or using the VoSci Pitch SDK (the "SDK") you accept it. If you accept for a company, you confirm that you may do so.
 
@@ -18,7 +18,7 @@ VoSci keeps all other rights. The SDK is licensed, not sold.
 
 | Licence | Who it is for | Price | Credit to VoSci |
 |---|---|---|---|
-| Evaluation | Development and testing only: `localhost`, debug and simulator builds, or a 30-day key | Free | None |
+| Evaluation | Development and testing only: without a key on `localhost`, in the iOS Simulator and in debug builds that use the Android package; anywhere else with a 30-day key | Free | None |
 | Community | Companies and people with under US$100,000 in yearly gross revenue or funding | Free | Required (section 3) |
 | Commercial | Under US$2 million in yearly gross revenue or funding, for up to 10 domains and 10 apps | US$3,000 a year | None |
 | Enterprise | US$2 million or more, or more domains or apps, or custom terms | By contract | None |
@@ -44,13 +44,13 @@ A key inside a released app can be read by others. That is expected, and is not 
 
 ## 5. Without a valid key
 
-Outside development builds, the SDK gives no pitch without a valid key. After a key's end date it keeps working for a time so that a late renewal does not break your app: 30 days for Community and 60 days for Commercial and Enterprise. This is not extra licence time.
+Outside development builds, the SDK gives no pitch without a valid key. After a key's end date it keeps working for a time so that a late renewal does not break your app: 30 days for Community and 365 days for Commercial and Enterprise. This is not extra licence time.
 
 ## 6. Audio and data
 
 The SDK works on the device. It never sends audio or pitch to VoSci.
 
-With an Evaluation or Community key, or no valid key, the SDK sends VoSci one message when it starts: the domain or app ID, the SDK version, the licence type and the platform. It holds nothing about your users. Commercial and Enterprise keys, `localhost`, and debug and simulator builds send nothing.
+With an Evaluation or Community key, or no valid key, the web, Swift and Kotlin packages send VoSci one message when they start: the domain or app ID, the SDK version, the licence type and the platform. It holds nothing about your users. Nothing is sent with a Commercial or Enterprise key, on `localhost`, in the iOS Simulator or in debug builds that use the Android package. The desktop and Unity libraries never send it.
 
 You are responsible for your own app: its privacy notices, asking for the microphone, and consent, including a parent's where the law asks for it.
 

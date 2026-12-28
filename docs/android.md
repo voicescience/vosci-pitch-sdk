@@ -66,6 +66,9 @@ mic.onFrames = { frames ->
         }
     }
 }
+mic.onError = { error ->
+    println("capture stopped: $error") // call start() to try again
+}
 mic.start()
 // ...
 mic.close()

@@ -10,7 +10,7 @@ public struct PitchTrackerConfig: Sendable {
     /// When `false`, `pitchHz == rawF0Hz` and `vibratoActive == false`.
     public var vibratoAware: Bool
     /// Signed offline license token (`vosci_sdk_v1.<payload>.<sig>`).
-    /// Optional in Debug and Simulator builds.
+    /// Needed everywhere but the iOS Simulator, debug builds included.
     public var licenseKey: String?
     /// Optional override endpoint for the disclosed Free/Eval init ping.
     public var pingEndpoint: URL?

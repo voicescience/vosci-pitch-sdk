@@ -6,7 +6,7 @@ import VosciPitchC
 ///
 /// Safe to use from several threads: audio arrives on one while the interface resets or reads on another.
 public final class PitchTracker {
-    public static let sdkVersion = "0.2.0"
+    public static let sdkVersion = "0.2.1"
 
     private static let logger = Logger(subsystem: "org.voicescience.pitchsdk", category: "license")
     private static let warnLock = NSLock()

@@ -16,12 +16,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VosciPitchFFI",
-            url: "https://github.com/voicescience/vosci-pitch-sdk/releases/download/0.2.0/VosciPitchFFI-0.2.0.xcframework.zip",
-            checksum: "d57fa4cfc63a6bc713a50c5c89336db354924c8d624accd1ec97b368e4c6f4e4"
+            url: "https://github.com/voicescience/vosci-pitch-sdk/releases/download/0.2.1/VosciPitchFFI-0.2.1.xcframework.zip",
+            checksum: "a25d28d269f5fbee834c037a4f9395dda268f4b4d4ba481ca840ca738b07d89a"
         ),
         .target(
             name: "VosciPitchSDK",
             dependencies: ["VosciPitchFFI"],
+            resources: [.process("PrivacyInfo.xcprivacy")],
             linkerSettings: [
                 .linkedFramework("CoreFoundation"),
                 .linkedFramework("AVFoundation"),
